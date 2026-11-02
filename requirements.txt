@@ -1,0 +1,9 @@
+pandas
+pyodbc
+sqlalchemy
+requests
+matplotlib
+python-pptx 
+anthropic 
+google-cloud-storage 
+gcsfs
